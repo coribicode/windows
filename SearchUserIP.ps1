@@ -1,3 +1,4 @@
+# Descobre atraves do nome de usuario qual foi a ultima máquina que o usuário logou
 & {
     $usuario = (Read-Host "Digite o nome do usuário (ex: nabuco.donosor)").Trim()
 
