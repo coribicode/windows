@@ -1,6 +1,6 @@
 # --- 1. SOLICITA IP, USUARIO E SENHA COM CONFIRMACAO ---
 $ip   = Read-Host "Digite o IP da maquina remota (ex: 192.168.0.20)"
-$user = Read-Host "Digite o Usuario (ex: DOMAIN\user_admin_domain)"
+$user = Read-Host "Digite o Usuario (ex: DOMAIN\Domain_admin_user)"
 
 do {
     $secPass1 = Read-Host "Digite a Senha" -AsSecureString
