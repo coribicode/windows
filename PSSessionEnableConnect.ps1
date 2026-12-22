@@ -1,4 +1,4 @@
-# --- 1. SOLICITA IP, USUARIO E SENHA COM CONFIRMACAO ---
+# --- 1. SOLICITA IP, USUARIO E SENHA COM CONFIRMACAO --
 $ip   = Read-Host "Digite o IP da maquina remota (ex: 192.168.0.20)"
 $user = Read-Host "Digite o Usuario (ex: DOMAIN\Domain_admin_user)"
 
